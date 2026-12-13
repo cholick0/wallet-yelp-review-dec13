@@ -8,10 +8,11 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 const MIN_CHARS = 1;
 const MAX_CHARS = 199;
 
-// v1: one-off 2am impulse buy. Sharp, but no recurring small spend and no
-// forgotten subscription, which the brief asks for by name.
+// v2: recurring small spend (nineteen lattes) + forgotten subscription
+// (meditation app since March) + receipts only a wallet would be asked to
+// hide. Payoff redefines the speaker instead of stock "I'm empty".
 const ENTRY =
-  "★☆☆☆☆ He bought a $38 phone case at 2:14am for the phone already in his hand, then tipped the delivery rider more than the noodles cost. Fast service; the customer is the leak.";
+  "★☆☆☆☆ Nineteen $6.80 oat lattes called 'small treats,' a $12.99 meditation app unopened since March, and receipts he asks me to hide: I'm not his wallet, I'm his subscription with pockets.";
 
 function checkEntry(text: string): void {
   if (text.length < MIN_CHARS || text.length > MAX_CHARS) {

@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review
 
 ## The entry
 
-> ★☆☆☆☆ He bought a $38 phone case at 2:14am for the phone already in his hand, then tipped the delivery rider more than the noodles cost. Fast service; the customer is the leak.
+> ★☆☆☆☆ Nineteen $6.80 oat lattes called 'small treats,' a $12.99 meditation app unopened since March, and receipts he asks me to hide: I'm not his wallet, I'm his subscription with pockets.
 
-176 characters, one line.
+188 characters, one line. The recurring small spend and the forgotten subscription the brief asks for, plus receipts only a wallet would be asked to hide.
 
 ## How it works
 
