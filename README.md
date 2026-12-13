@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review
 
 ## The entry
 
-> ★☆☆☆☆ Nineteen $6.80 oat lattes called 'small treats,' a $12.99 meditation app unopened since March, and receipts he asks me to hide: I'm not his wallet, I'm his subscription with pockets.
+> ★☆☆☆☆ I hold nineteen $6.80 oat lattes he calls 'small treats,' a $12.99 meditation app unopened since March, and receipts he asks me to hide: I'm not his wallet, I'm his subscription with pockets.
 
-188 characters, one line. The recurring small spend and the forgotten subscription the brief asks for, plus receipts only a wallet would be asked to hide.
+197 characters, one line. First-person wallet from the first clause ("I hold" is literally what a wallet does): the recurring small spend and the forgotten subscription the brief asks for, receipts only a wallet would be asked to hide, and a payoff that redefines the speaker.
 
 ## How it works
 

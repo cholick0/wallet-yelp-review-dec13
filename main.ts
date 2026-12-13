@@ -8,11 +8,12 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 const MIN_CHARS = 1;
 const MAX_CHARS = 199;
 
-// v2: recurring small spend (nineteen lattes) + forgotten subscription
-// (meditation app since March) + receipts only a wallet would be asked to
-// hide. Payoff redefines the speaker instead of stock "I'm empty".
+// v3 (final): first-person wallet from the first clause — "I hold" is
+// literally what a wallet does — then the recurring small spend, the
+// forgotten subscription, and the hidden receipts, landing on a payoff
+// that redefines the speaker instead of stock "I'm empty".
 const ENTRY =
-  "★☆☆☆☆ Nineteen $6.80 oat lattes called 'small treats,' a $12.99 meditation app unopened since March, and receipts he asks me to hide: I'm not his wallet, I'm his subscription with pockets.";
+  "★☆☆☆☆ I hold nineteen $6.80 oat lattes he calls 'small treats,' a $12.99 meditation app unopened since March, and receipts he asks me to hide: I'm not his wallet, I'm his subscription with pockets.";
 
 function checkEntry(text: string): void {
   if (text.length < MIN_CHARS || text.length > MAX_CHARS) {
